@@ -4,6 +4,8 @@
 
 A cutting-edge, futuristic portfolio website featuring a 3D interactive hero section, glassmorphism design, and comprehensive admin dashboard. The application showcases projects, handles contact forms with file uploads, and integrates with Telegram for notifications. Built as a full-stack application with modern web technologies, it combines visual appeal with practical functionality for portfolio management.
 
+**Production Ready**: Configured for deployment on Vercel and Koyeb platforms with Docker support and health monitoring.
+
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.

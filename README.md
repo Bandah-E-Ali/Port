@@ -33,6 +33,25 @@ A cutting-edge, futuristic portfolio website built with React, Three.js, and Exp
 - multer file uploads
 - Telegram Bot API
 
+## 🚀 Deployment
+
+This project is ready for deployment on both **Vercel** and **Koyeb** platforms with pre-configured files:
+
+- `vercel.json` - Vercel deployment configuration
+- `Dockerfile` - Docker container for Koyeb deployment
+- `koyeb.yaml` - Koyeb service configuration
+- `build.sh` - Production build script
+
+### Quick Deploy Links:
+- **Vercel**: [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new)
+- **Koyeb**: Deploy via Git or Docker Hub
+
+For detailed deployment instructions, see [DEPLOYMENT.md](./DEPLOYMENT.md)
+
+## 🔑 Admin Access
+- Email: `admin@bandaheali.com`
+- Password: `bandaheali123`
+
 ## 📦 Installation
 
 1. **Clone the repository**

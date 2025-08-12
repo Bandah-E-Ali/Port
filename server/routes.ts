@@ -18,6 +18,15 @@ const upload = multer({
 const JWT_SECRET = process.env.JWT_SECRET || 'your-secret-key';
 
 export async function registerRoutes(app: Express): Promise<Server> {
+  // Health check endpoint for deployment platforms
+  app.get('/api/health', (req, res) => {
+    res.status(200).json({ 
+      status: 'ok',
+      timestamp: new Date().toISOString(),
+      service: 'Bandaheali Portfolio API'
+    });
+  });
+
   // Auth routes
   app.post("/api/auth/login", async (req, res) => {
     try {
